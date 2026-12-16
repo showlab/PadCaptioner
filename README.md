@@ -12,14 +12,17 @@
 
 <p align="center">
   <a href="https://arxiv.org/pdf/2607.02963">Paper</a> &nbsp; | &nbsp;
+  <a href="https://eccv.ecva.net/virtual/2026/poster/5745">ECCV Page</a> &nbsp; | &nbsp;
+  <a href="https://www.youtube.com/watch?v=UilPP0lYz-Y">Video Introduction</a> &nbsp; | &nbsp;
   <a href="https://huggingface.co/papers/2607.02963">HF Daily Paper</a> &nbsp; | &nbsp;
-  <a href="#demo">Demo</a> &nbsp; | &nbsp;
+  <a href="https://huggingface.co/spaces/hugging-apps/padcaptioner">Demo</a> &nbsp; | &nbsp;
+  <a href="#demo-video">Demo Video</a> &nbsp; | &nbsp;
   <a href="#news">News</a> &nbsp; | &nbsp;
   <a href="#overview">Overview</a>
 </p>
 
 
-## Demo
+## Demo Video
 
 <p align="center">
   <a href="media/padcaptioner_demo.mp4">
@@ -34,6 +37,7 @@
 
 ## 📢 News
 
+- [2026-11] 🤗 An interactive online demo is now available on [Hugging Face Spaces](https://huggingface.co/spaces/hugging-apps/padcaptioner) (running on free ZeroGPU)! Many thanks to [Apolinario (@apolinario)](https://github.com/apolinario) from Hugging Face for building it.
 - [2026-08] The code and model have been released!
 - [2026-07] Our work is featured by [DailyPapers](https://x.com/HuggingPapers/status/2076401494295826468)!
 - [2026-07] Our paper is available on [arXiv](https://arxiv.org/abs/2607.02963).
